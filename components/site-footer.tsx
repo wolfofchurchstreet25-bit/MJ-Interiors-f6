@@ -25,9 +25,6 @@ export function SiteFooter() {
           </li>
         </ul>
       </div>
-      <p className="mx-auto max-w-6xl px-5 pb-8 text-xs text-muted-foreground md:px-8">
-        We only use the details you send on WhatsApp to reply to your enquiry.
-      </p>
     </footer>
   )
 }

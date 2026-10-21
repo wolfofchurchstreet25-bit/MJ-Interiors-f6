@@ -26,7 +26,7 @@ export function Visit() {
             </address>
             <div className="mt-6 flex flex-wrap gap-3">
               <ExternalLink href={site.mapsUrl}>Open in Google Maps</ExternalLink>
-              <ExternalLink href={site.instagramUrl}>Instagram</ExternalLink>
+              <ExternalLink href={site.instagramUrl}>Instagram {site.instagramHandle}</ExternalLink>
             </div>
           </div>
         </div>

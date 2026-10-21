@@ -13,7 +13,7 @@ export function Gallery() {
               <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-muted">
                 <Image
                   src={project.src || '/placeholder.svg'}
-                  alt={`${project.title} interior design project`}
+                  alt={`${project.title} project in ${project.location}`}
                   fill
                   sizes="(min-width: 768px) 25vw, 50vw"
                   className="object-cover transition-transform duration-500 hover:scale-105"
@@ -21,6 +21,7 @@ export function Gallery() {
               </div>
               <figcaption className="mt-3">
                 <span className="block text-sm font-medium">{project.title}</span>
+                <span className="block text-xs text-muted-foreground">{project.location}</span>
               </figcaption>
             </figure>
           </li>

@@ -7,9 +7,9 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 const fraunces = Fraunces({ subsets: ['latin'], variable: '--font-fraunces' })
 
 export const metadata: Metadata = {
-  title: 'MJ Interiors — Interior Design Studio, Akshayanagar, Bengaluru',
+  title: 'Halden Studio — Interior Design, London',
   description:
-    'MJ Interiors is an interior design studio in Akshayanagar, Bengaluru, designing thoughtful interiors for homes and workspaces. Enquire on WhatsApp.',
+    'Halden Studio is a London interior design studio creating quiet, considered interiors for homes and small spaces. Enquire on WhatsApp.',
   generator: 'v0.app',
   icons: {
     icon: [
