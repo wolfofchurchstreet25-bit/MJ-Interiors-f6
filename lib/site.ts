@@ -1,7 +1,7 @@
 const whatsappNumber = '917411602736'
 const whatsappMessage = 'Hi MJ Interiors, I’d like to enquire about a project.'
 const address =
-  'SHOP NUMBER: 4, Koppa Rd, opp. to ST.ANTHONYS SCHOOL Begur, RAOD, Yelenahalli, Akshayanagar, Bengaluru'
+  "Shop Number: 4, Koppa Rd, opp. to St. Antony's School, Begur Road, Yelenahalli, Akshayanagar, Bengaluru-560114"
 
 export const site = {
   name: 'MJ Interiors',
