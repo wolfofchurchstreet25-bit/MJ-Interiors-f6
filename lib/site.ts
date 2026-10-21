@@ -9,7 +9,10 @@ export const site = {
   address,
   whatsappUrl: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`,
   mapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`,
-  hours: [{ days: 'Tuesday – Sunday', time: '9 am – 7 pm' }],
+  hours: [
+    { days: 'Monday (Pargat Diwas)', time: '9 am – 7 pm' },
+    { days: 'Tuesday – Sunday', time: '9 am – 7 pm' },
+  ],
   hoursNote: 'Hours might differ.',
   services: [
     {
