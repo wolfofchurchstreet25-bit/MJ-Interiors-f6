@@ -8,14 +8,27 @@ export const site = {
   tagline: 'Thoughtful, liveable interiors for homes and workspaces in Bengaluru.',
   address,
   whatsappUrl: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`,
-  instagramUrl: 'https://www.instagram.com/',
   mapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`,
-  hours: [{ days: 'Wednesday', time: '9 am – 7 pm' }],
+  hours: [{ days: 'Monday (Pargat Diwas)', time: '9 am – 7 pm' }],
+  hoursNote: 'Hours might differ.',
   services: [
     {
       title: 'Interior Designing',
       description:
         'Complete interior design for homes and commercial spaces, from layout and materials to furniture and finishing touches.',
+    },
+    {
+      title: 'Kitchen & bathroom planning',
+      description:
+        'Detailed layouts, material selection and joinery drawings for the hardest-working rooms.',
+    },
+    {
+      title: 'Commercial spaces',
+      description: 'Cafés, studios and boutique retail designed to feel calm, welcoming and on-brand.',
+    },
+    {
+      title: 'Design consultation',
+      description: 'A two-hour session at your space with practical advice you can act on straight away.',
     },
   ],
   projects: [
