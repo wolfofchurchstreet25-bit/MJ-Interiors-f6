@@ -17,6 +17,23 @@ export function Services() {
             </li>
           ))}
         </ol>
+        <div className="mt-14 rounded-3xl bg-background p-5 md:mt-20 md:p-8">
+          <div className="mb-7 flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
+            <div>
+              <p className="text-sm font-medium uppercase tracking-[0.18em] text-accent">Interior modeling</p>
+              <h3 className="mt-2 font-serif text-3xl tracking-tight md:text-4xl">See it before it is built.</h3>
+            </div>
+            <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">CAD and 3D visualisations help you make confident choices about layout, colour and materials.</p>
+          </div>
+          <div className="grid gap-4 md:grid-cols-2">
+            {site.modelingProjects.map((project) => (
+              <figure key={project.src} className="overflow-hidden rounded-2xl bg-muted">
+                <img src={project.src} alt={project.title} className="aspect-[16/9] w-full object-cover" />
+                <figcaption className="px-4 py-3 text-sm font-medium">{project.title}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   )
