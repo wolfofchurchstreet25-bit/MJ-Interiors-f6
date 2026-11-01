@@ -20,16 +20,12 @@ export function Hero() {
       <div className="mt-8">
         <WhatsAppButton size="sm" className="h-12 px-6 text-base" />
       </div>
-      <div className="relative mt-12 aspect-[4/5] overflow-hidden rounded-lg sm:aspect-[16/10] md:mt-16">
-        <Image
-          src="/images/hero.png"
-          alt="A calm living room with limewash walls, oak furniture and a linen sofa in soft morning light"
-          fill
-          priority
-          sizes="(min-width: 1152px) 1088px, 100vw"
-          className="object-cover"
-        />
-      </div>
+      <blockquote className="mt-12 max-w-2xl border-l-4 border-accent pl-6 md:mt-16">
+        <p className="font-serif text-2xl leading-snug tracking-tight text-pretty md:text-3xl">
+          {'“Design is not just what it looks like and feels like. Design is how it works.”'}
+        </p>
+        <footer className="mt-4 text-sm text-muted-foreground">{'— Steve Jobs'}</footer>
+      </blockquote>
     </section>
   )
 }
