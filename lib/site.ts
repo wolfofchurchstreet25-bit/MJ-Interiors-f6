@@ -35,6 +35,7 @@ export const site = {
     },
   ],
   projects: [
+    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171441%20%281%29~2-G2AObTDbllQ1VaNM8c6nZxmXCue655.jpg', title: 'Bright Entryway' },
     { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171112%20%281%29-rLDd0TNd7Be9zZyk6NRkiB4jNaU9CJ.png', title: 'Warm Living Room' },
     { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171504%20%281%29~2-XEQl0kjZgvd1zPowravSN1eVY8eoxr.jpg', title: 'Family Lounge' },
     { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171106%20%281%29-PrS1X2cwN3DcNyxfqmWfqjEgE0Autq.png', title: 'Glass Wardrobe' },
