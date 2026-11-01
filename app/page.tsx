@@ -1,7 +1,6 @@
 import { About } from '@/components/about'
 import { Enquire } from '@/components/enquire'
 import { Gallery } from '@/components/gallery'
-import { DesignQuote } from '@/components/design-quote'
 import { Hero } from '@/components/hero'
 import { Services } from '@/components/services'
 import { SiteFooter } from '@/components/site-footer'
@@ -19,7 +18,6 @@ export default function Page() {
         <About />
         <Visit />
         <Enquire />
-        <DesignQuote />
       </main>
       <SiteFooter />
     </>
