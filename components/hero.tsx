@@ -24,7 +24,7 @@ export function Hero() {
             {site.tagline}
           </p>
           <div className="mt-8">
-            <WhatsAppButton size="sm" className="h-12 px-6 text-base" />
+            <WhatsAppButton size="sm" iconOnlyOnMobile className="size-12 px-0 sm:h-12 sm:w-auto sm:px-6 sm:text-base" />
           </div>
         </div>
       </div>

@@ -22,7 +22,17 @@ export function Visit() {
           </div>
           <div>
             <h3 className="text-sm font-medium uppercase tracking-[0.15em] text-muted-foreground">Studio</h3>
-            <div className="mt-4">
+            <div className="mt-4 overflow-hidden rounded-2xl border border-border bg-muted">
+              <iframe
+                title="MJ Interiors on Google Maps"
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(site.address)}&output=embed`}
+                className="aspect-[16/9] w-full"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
+            </div>
+            <div className="mt-3">
               <ExternalLink href={site.mapsUrl}>Open in Google Maps</ExternalLink>
             </div>
           </div>
@@ -38,7 +48,7 @@ function ExternalLink({ href, children }: { href: string; children: React.ReactN
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex h-16 w-full items-center justify-between gap-3 rounded-full border border-foreground/20 px-6 text-sm font-medium transition-colors hover:border-foreground hover:bg-foreground hover:text-background md:h-20 md:text-base"
+      className="inline-flex h-10 items-center gap-2 rounded-full border border-foreground/20 px-4 text-sm font-medium transition-colors hover:border-foreground hover:bg-foreground hover:text-background"
     >
       {children}
       <ArrowUpRight className="size-4" aria-hidden="true" />
