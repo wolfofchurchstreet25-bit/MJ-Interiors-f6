@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Menu, X } from 'lucide-react'
+import { MapPin, Menu, X } from 'lucide-react'
 import { site } from '@/lib/site'
 
 const links = [
@@ -22,7 +22,7 @@ export function SiteHeader() {
           {site.name}
         </a>
 
-        <nav aria-label="Main" className="hidden md:block">
+        <nav aria-label="Main" className="ml-auto hidden md:block">
           <ul className="flex items-center gap-8 text-sm text-muted-foreground">
             {links.map((link) => (
               <li key={link.href}>
@@ -33,6 +33,17 @@ export function SiteHeader() {
             ))}
           </ul>
         </nav>
+
+        <a
+          href={site.mapsUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View MJ Interiors location in Google Maps"
+          className="ml-auto inline-flex size-10 items-center justify-center rounded-full bg-primary text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary md:ml-8 md:h-10 md:w-auto md:gap-2 md:px-4"
+        >
+          <MapPin className="size-4" aria-hidden="true" />
+          <span className="hidden text-sm font-medium md:inline">Location</span>
+        </a>
 
         <button
           type="button"

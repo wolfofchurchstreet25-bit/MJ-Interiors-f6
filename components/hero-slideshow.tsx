@@ -27,8 +27,8 @@ export function HeroSlideshow({ images }: { images: { src: string; title: string
           />
         ))}
       </div>
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-background via-background/95 via-45% to-background/20" aria-hidden="true" />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-background/30 via-transparent to-background/10" aria-hidden="true" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-background via-background/75 via-45% to-primary/35" aria-hidden="true" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-br from-accent/15 via-transparent to-primary/25 mix-blend-multiply" aria-hidden="true" />
       <button
         type="button"
         onClick={() => setIsPaused((paused) => !paused)}
