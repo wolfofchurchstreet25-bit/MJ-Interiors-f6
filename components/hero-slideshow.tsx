@@ -16,19 +16,19 @@ export function HeroSlideshow({ images }: { images: { src: string; title: string
 
   return (
     <>
-      <div className="absolute inset-0 -z-20" aria-hidden="true">
+      <div className="absolute inset-0 -z-20 overflow-hidden" aria-hidden="true">
         {images.map((image, index) => (
           <img
             key={image.src}
             src={image.src}
             alt=""
-            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 motion-reduce:transition-none ${index === activeIndex ? 'opacity-100' : 'opacity-0'}`}
+            className={`absolute inset-0 h-full w-full object-cover object-center opacity-75 transition-opacity duration-1000 motion-reduce:transition-none md:object-[center_55%] ${index === activeIndex ? 'opacity-75' : 'opacity-0'}`}
             fetchPriority={index === 0 ? 'high' : 'auto'}
           />
         ))}
       </div>
-      <div className="absolute inset-0 -z-10 bg-foreground/45" aria-hidden="true" />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-foreground/60 via-foreground/25 to-transparent" aria-hidden="true" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-background via-background/95 via-45% to-background/20" aria-hidden="true" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-background/30 via-transparent to-background/10" aria-hidden="true" />
       <button
         type="button"
         onClick={() => setIsPaused((paused) => !paused)}

@@ -1,4 +1,4 @@
-import { ArrowUpRight } from 'lucide-react'
+import { MapPin } from 'lucide-react'
 import { site } from '@/lib/site'
 import { SectionHeading } from './section-heading'
 
@@ -22,12 +22,12 @@ export function Visit() {
           </div>
           <div>
             <h3 className="text-sm font-medium uppercase tracking-[0.15em] text-muted-foreground">Studio</h3>
-            <address className="mt-5 font-serif text-2xl not-italic leading-snug tracking-tight md:text-3xl">
+            <div className="mt-4">
+              <ExternalLink href={site.mapsUrl}>Location</ExternalLink>
+            </div>
+            <address className="mt-4 font-serif text-2xl not-italic leading-snug tracking-tight md:text-3xl">
               {site.address}
             </address>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <ExternalLink href={site.mapsUrl}>Open in Google Maps</ExternalLink>
-            </div>
           </div>
         </div>
       </div>
@@ -41,10 +41,10 @@ function ExternalLink({ href, children }: { href: string; children: React.ReactN
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex h-11 items-center gap-2 rounded-full border border-foreground/20 px-5 text-sm font-medium transition-colors hover:border-foreground hover:bg-foreground hover:text-background"
+      className="inline-flex h-8 items-center gap-2 rounded-full border border-foreground/20 px-3 text-xs font-medium transition-colors hover:border-foreground hover:bg-foreground hover:text-background"
     >
+      <MapPin className="size-3.5" aria-hidden="true" />
       {children}
-      <ArrowUpRight className="size-4" aria-hidden="true" />
       <span className="sr-only">(opens in a new tab)</span>
     </a>
   )
