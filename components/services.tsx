@@ -20,7 +20,7 @@ export function Services() {
             aria-expanded={isServicesExpanded}
             aria-controls="services-details"
             onClick={() => setIsServicesExpanded((expanded) => !expanded)}
-            className="flex w-full items-center justify-between gap-4 rounded-md py-3 text-left font-semibold text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            className="flex w-full items-center justify-between gap-4 rounded-xl border border-services-accent/50 bg-transparent px-4 py-3 text-left font-semibold text-services-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-services-accent"
           >
             <span>Interior modeling</span>
             <ChevronDown className={`size-4 shrink-0 transition-transform ${isServicesExpanded ? 'rotate-180' : ''}`} aria-hidden="true" />
