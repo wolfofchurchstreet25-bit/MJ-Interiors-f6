@@ -14,13 +14,13 @@ export function Services() {
         <div className="sr-only md:not-sr-only">
           <SectionHeading id="services-heading" eyebrow="Services" title="What we do" />
         </div>
-        <div className="mb-5 rounded-2xl border-2 border-primary/20 bg-background p-4 md:hidden">
+        <div className="mb-5 md:hidden">
           <button
             type="button"
             aria-expanded={isServicesExpanded}
             aria-controls="services-details"
             onClick={() => setIsServicesExpanded((expanded) => !expanded)}
-            className="flex w-full items-center justify-between gap-4 text-left font-semibold"
+            className="flex w-full items-center justify-between gap-4 rounded-md py-3 text-left font-semibold text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
             <span>Interior modeling</span>
             <ChevronDown className={`size-4 shrink-0 transition-transform ${isServicesExpanded ? 'rotate-180' : ''}`} aria-hidden="true" />

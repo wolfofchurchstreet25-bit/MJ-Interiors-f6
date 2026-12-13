@@ -5,7 +5,7 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative isolate flex min-h-[34rem] w-full flex-col justify-center overflow-hidden px-5 py-16 md:min-h-[42rem] md:px-8 md:py-20"
+      className="relative isolate flex min-h-[26rem] w-full flex-col justify-center overflow-hidden px-5 py-12 md:min-h-[42rem] md:px-8 md:py-20"
     >
       <div className="relative z-0 mx-auto w-full max-w-6xl">
         <div className="max-w-2xl">
