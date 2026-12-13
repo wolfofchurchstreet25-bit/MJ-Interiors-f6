@@ -8,7 +8,7 @@ export function Hero() {
       id="top"
       className="relative isolate flex min-h-[34rem] w-full flex-col justify-center overflow-hidden px-5 py-16 md:min-h-[42rem] md:px-8 md:py-20"
     >
-      <HeroSlideshow images={site.projects} />
+      <HeroSlideshow images={site.projects.slice(1, 2)} />
       <div className="relative z-0 mx-auto w-full max-w-6xl">
         <div className="max-w-2xl">
           <p className="mb-6 inline-flex rounded-full border border-border bg-background/75 px-3 py-1 text-xs text-muted-foreground backdrop-blur-sm">

@@ -25,9 +25,6 @@ export function Visit() {
             <div className="mt-4">
               <ExternalLink href={site.mapsUrl}>Open in Google Maps</ExternalLink>
             </div>
-            <address className="mt-4 font-serif text-2xl not-italic leading-snug tracking-tight md:text-3xl">
-              {site.address}
-            </address>
           </div>
         </div>
       </div>
