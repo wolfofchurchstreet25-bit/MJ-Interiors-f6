@@ -1,5 +1,4 @@
 import { site } from '@/lib/site'
-import { HeroSlideshow } from './hero-slideshow'
 import { WhatsAppButton } from './whatsapp-button'
 
 export function Hero() {
@@ -8,7 +7,6 @@ export function Hero() {
       id="top"
       className="relative isolate flex min-h-[34rem] w-full flex-col justify-center overflow-hidden px-5 py-16 md:min-h-[42rem] md:px-8 md:py-20"
     >
-      <HeroSlideshow images={site.projects.slice(1, 2)} />
       <div className="relative z-0 mx-auto w-full max-w-6xl">
         <div className="max-w-2xl">
           <p className="text-[10px] font-medium uppercase tracking-[0.14em] text-accent sm:text-xs sm:tracking-[0.2em]">
