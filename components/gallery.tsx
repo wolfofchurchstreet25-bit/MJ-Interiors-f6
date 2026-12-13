@@ -1,4 +1,3 @@
-import Image from 'next/image'
 import { site } from '@/lib/site'
 import { SectionHeading } from './section-heading'
 
@@ -11,17 +10,14 @@ export function Gallery() {
           <li key={project.src}>
             <figure>
               <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-muted">
-                <Image
-                  src={project.src || '/placeholder.svg'}
-                  alt={`${project.title} project in ${project.location}`}
-                  fill
-                  sizes="(min-width: 768px) 25vw, 50vw"
-                  className="object-cover transition-transform duration-500 hover:scale-105"
+                <img
+                  src={project.src}
+                  alt={`${project.title} interior design project`}
+                  className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                 />
               </div>
               <figcaption className="mt-3">
                 <span className="block text-sm font-medium">{project.title}</span>
-                <span className="block text-xs text-muted-foreground">{project.location}</span>
               </figcaption>
             </figure>
           </li>

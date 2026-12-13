@@ -8,8 +8,7 @@ export function Enquire() {
           Have a space in mind?
         </h2>
         <p className="mt-4 max-w-md leading-relaxed text-primary-foreground/70 text-pretty">
-          Send us a message with a few photos and a little about your project. We usually reply within one working
-          day.
+          Send us a message with a few photos and a little about your project.
         </p>
         <WhatsAppButton className="mt-10 w-full sm:w-auto" />
       </div>

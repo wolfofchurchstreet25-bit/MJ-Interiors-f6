@@ -18,6 +18,7 @@ export function Visit() {
                 </div>
               ))}
             </dl>
+            <p className="mt-3 text-sm text-muted-foreground">{site.hoursNote}</p>
           </div>
           <div>
             <h3 className="text-sm font-medium uppercase tracking-[0.15em] text-muted-foreground">Studio</h3>
@@ -26,7 +27,6 @@ export function Visit() {
             </address>
             <div className="mt-6 flex flex-wrap gap-3">
               <ExternalLink href={site.mapsUrl}>Open in Google Maps</ExternalLink>
-              <ExternalLink href={site.instagramUrl}>Instagram {site.instagramHandle}</ExternalLink>
             </div>
           </div>
         </div>

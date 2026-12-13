@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { site } from '@/lib/site'
 
 export function SiteFooter() {
@@ -7,12 +8,7 @@ export function SiteFooter() {
         <p>
           © {new Date().getFullYear()} {site.name}
         </p>
-        <ul className="flex gap-6">
-          <li>
-            <a href={site.instagramUrl} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
-              Instagram
-            </a>
-          </li>
+        <ul className="flex flex-wrap gap-x-6 gap-y-2">
           <li>
             <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
               Google Maps
@@ -23,8 +19,16 @@ export function SiteFooter() {
               WhatsApp
             </a>
           </li>
+          <li>
+            <Link href="/privacy" className="hover:text-foreground">
+              Privacy & terms
+            </Link>
+          </li>
         </ul>
       </div>
+      <p className="mx-auto max-w-6xl px-5 pb-8 text-xs text-muted-foreground md:px-8">
+        We only use the details you send on WhatsApp to reply to your enquiry.
+      </p>
     </footer>
   )
 }
