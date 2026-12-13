@@ -13,7 +13,7 @@ export function HeroSlideshow({ images }: { images: { src: string; title: string
           fetchPriority="high"
         />
       </div>
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-background/30 via-background/10 to-transparent" aria-hidden="true" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-background/30 via-background/10 to-transparent backdrop-blur-[2px]" aria-hidden="true" />
     </>
   )
 }

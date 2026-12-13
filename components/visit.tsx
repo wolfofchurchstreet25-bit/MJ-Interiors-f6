@@ -38,7 +38,7 @@ function ExternalLink({ href, children }: { href: string; children: React.ReactN
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex h-11 items-center gap-2 rounded-full border border-foreground/20 px-5 text-sm font-medium transition-colors hover:border-foreground hover:bg-foreground hover:text-background"
+      className="inline-flex h-16 w-full items-center justify-between gap-3 rounded-full border border-foreground/20 px-6 text-sm font-medium transition-colors hover:border-foreground hover:bg-foreground hover:text-background md:h-20 md:text-base"
     >
       {children}
       <ArrowUpRight className="size-4" aria-hidden="true" />
