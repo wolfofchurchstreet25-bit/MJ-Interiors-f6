@@ -1,29 +1,32 @@
-const whatsappNumber = '917411602736'
-const whatsappMessage = 'Hi MJ Interiors, I’d like to enquire about a project.'
-const address =
-  "Shop Number: 4, Koppa Rd, opp. to St. Antony's School, Begur Road, Yelenahalli, Akshayanagar, Bengaluru-560114"
+const whatsappNumber = '447700900123'
+const whatsappMessage = "Hi Halden Studio, I'd like to enquire about a project."
+const address = '14 Ash Lane, Shoreditch, London E2 7DJ'
 
 export const site = {
-  name: 'MJ Interiors',
-  tagline: 'Thoughtful, liveable interiors for homes and workspaces in Bengaluru.',
+  name: 'Halden Studio',
+  tagline: 'Quiet, considered interiors for homes and small spaces.',
   address,
   whatsappUrl: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`,
+  instagramUrl: 'https://instagram.com/haldenstudio',
+  instagramHandle: '@haldenstudio',
   mapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`,
   hours: [
-    { days: 'Monday (Pargat Diwas)', time: '9 am – 7 pm' },
-    { days: 'Tuesday – Sunday', time: '9 am – 7 pm' },
+    { days: 'Monday – Friday', time: '9:00 – 18:00' },
+    { days: 'Saturday', time: '10:00 – 16:00, by appointment' },
+    { days: 'Sunday', time: 'Closed' },
   ],
-  hoursNote: 'Hours might differ.',
   services: [
     {
-      title: 'Interior Designing',
-      description:
-        'Complete interior design for homes and commercial spaces, from layout and materials to furniture and finishing touches.',
+      title: 'Full interior design',
+      description: 'Concept to completion for whole homes, including layout, finishes, furniture and styling.',
+    },
+    {
+      title: 'Room refresh',
+      description: 'A focused redesign of a single room with a clear shopping list and styling plan.',
     },
     {
       title: 'Kitchen & bathroom planning',
-      description:
-        'Detailed layouts, material selection and joinery drawings for the hardest-working rooms.',
+      description: 'Detailed layouts, material selection and joinery drawings for the hardest-working rooms.',
     },
     {
       title: 'Commercial spaces',
@@ -35,17 +38,13 @@ export const site = {
     },
   ],
   projects: [
-    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171441%20%281%29~2-G2AObTDbllQ1VaNM8c6nZxmXCue655.jpg', title: 'Bright Entryway', description: 'A welcoming first impression with clean lines and layered lighting.' },
-    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171112%20%281%29-rLDd0TNd7Be9zZyk6NRkiB4jNaU9CJ.png', title: 'Warm Living Room', description: 'A comfortable gathering space grounded in warm wood and soft light.' },
-    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171504%20%281%29~2-XEQl0kjZgvd1zPowravSN1eVY8eoxr.jpg', title: 'Family Lounge', description: 'An easy-going family room designed for everyday comfort.' },
-    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171106%20%281%29-PrS1X2cwN3DcNyxfqmWfqjEgE0Autq.png', title: 'Glass Wardrobe', description: 'A sleek wardrobe detail balancing storage and a sense of openness.' },
-    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171549%20%281%29%20%281%29~2-uwFovnDhZxgG9ocokkoOWPnmuRuwCY.jpg', title: 'Statement Bedroom' },
-    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171216%20%281%29%20%281%29-vlz7qZdom85tMV79Lbl0sAgMV5l6OG.png', title: 'Turquoise Kitchen' },
-    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171602~2-iEHit2Nf1uvefSYWahal1DcDKbnf79.jpg', title: 'Blue Sofa Lounge' },
-    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171206%20%281%29-kF3ykHTvtpuFpPMiROaNwg8gYRndIe.png', title: 'Classic Kitchen' },
-  ],
-  modelingProjects: [
-    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171313%20%281%29-e92TJuD5MRdNDUb7ImabQBff4HxOfg.png', title: 'Bedroom 3D model' },
-    { src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot_20261024-171211%20%281%29-v6nnfBYG5nGGTCdlvZOp7qqJyHPMDV.png', title: 'Kitchen 3D model' },
+    { src: '/images/project-1.png', title: 'Oak & Travertine Kitchen', location: 'Hackney' },
+    { src: '/images/project-2.png', title: 'Linen Bedroom', location: 'Islington' },
+    { src: '/images/project-3.png', title: 'Stone Bathroom', location: 'Clapton' },
+    { src: '/images/project-4.png', title: 'Round Table Dining', location: 'Peckham' },
+    { src: '/images/project-5.png', title: 'Corner Café', location: 'Bethnal Green' },
+    { src: '/images/project-6.png', title: 'Reading Nook', location: 'Stoke Newington' },
+    { src: '/images/project-7.png', title: 'Arched Entryway', location: 'Highbury' },
+    { src: '/images/project-8.png', title: 'Warehouse Loft', location: 'Shoreditch' },
   ],
 }

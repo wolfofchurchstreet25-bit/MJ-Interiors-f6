@@ -5,11 +5,9 @@ import { site } from '@/lib/site'
 export function WhatsAppButton({
   size = 'lg',
   className,
-  iconOnlyOnMobile = false,
 }: {
   size?: 'sm' | 'lg'
   className?: string
-  iconOnlyOnMobile?: boolean
 }) {
   return (
     <a
@@ -22,8 +20,8 @@ export function WhatsAppButton({
         className,
       )}
     >
-      <MessageCircle className={cn(size === 'lg' ? 'size-6' : 'size-4', iconOnlyOnMobile && 'size-5 sm:size-4')} aria-hidden="true" />
-      <span className={cn(iconOnlyOnMobile && 'sr-only sm:not-sr-only')}>Enquire on WhatsApp</span>
+      <MessageCircle className={size === 'lg' ? 'size-6' : 'size-4'} aria-hidden="true" />
+      Enquire on WhatsApp
       <span className="sr-only">(opens in a new tab)</span>
     </a>
   )

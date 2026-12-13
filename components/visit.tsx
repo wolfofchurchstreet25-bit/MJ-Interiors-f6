@@ -5,7 +5,7 @@ import { SectionHeading } from './section-heading'
 export function Visit() {
   return (
     <section id="visit" aria-labelledby="visit-heading" className="scroll-mt-16 border-t border-border">
-      <div className="mx-auto max-w-6xl px-5 py-10 md:px-8 md:py-24">
+      <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24">
         <SectionHeading id="visit-heading" eyebrow="Visit" title="Hours & location" />
         <div className="grid gap-12 md:grid-cols-2">
           <div>
@@ -18,22 +18,15 @@ export function Visit() {
                 </div>
               ))}
             </dl>
-            <p className="mt-3 text-sm text-muted-foreground">{site.hoursNote}</p>
           </div>
           <div>
             <h3 className="text-sm font-medium uppercase tracking-[0.15em] text-muted-foreground">Studio</h3>
-            <div className="mt-4 overflow-hidden rounded-2xl border border-border bg-muted">
-              <iframe
-                title="MJ Interiors on Google Maps"
-                src={`https://maps.google.com/maps?q=${encodeURIComponent(site.address)}&output=embed`}
-                className="aspect-[16/9] w-full"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                allowFullScreen
-              />
-            </div>
-            <div className="mt-3">
+            <address className="mt-5 font-serif text-2xl not-italic leading-snug tracking-tight md:text-3xl">
+              {site.address}
+            </address>
+            <div className="mt-6 flex flex-wrap gap-3">
               <ExternalLink href={site.mapsUrl}>Open in Google Maps</ExternalLink>
+              <ExternalLink href={site.instagramUrl}>Instagram {site.instagramHandle}</ExternalLink>
             </div>
           </div>
         </div>
@@ -48,7 +41,7 @@ function ExternalLink({ href, children }: { href: string; children: React.ReactN
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex h-10 items-center gap-2 rounded-full border border-foreground/20 px-4 text-sm font-medium transition-colors hover:border-foreground hover:bg-foreground hover:text-background"
+      className="inline-flex h-11 items-center gap-2 rounded-full border border-foreground/20 px-5 text-sm font-medium transition-colors hover:border-foreground hover:bg-foreground hover:text-background"
     >
       {children}
       <ArrowUpRight className="size-4" aria-hidden="true" />

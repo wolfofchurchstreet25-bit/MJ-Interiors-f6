@@ -1,7 +1,3 @@
-'use client'
-
-import { useState } from 'react'
-import { MapPin, Menu, X } from 'lucide-react'
 import { site } from '@/lib/site'
 
 const links = [
@@ -12,20 +8,16 @@ const links = [
 ]
 
 export function SiteHeader() {
-  const [open, setOpen] = useState(false)
-  const close = () => setOpen(false)
-
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/85 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:px-8">
-        <a href="#top" onClick={close} className="font-serif text-lg tracking-tight md:text-xl">
+        <a href="#top" className="font-serif text-xl tracking-tight">
           {site.name}
         </a>
-
-        <nav aria-label="Main" className="ml-auto hidden md:block">
-          <ul className="flex items-center gap-8 text-sm text-muted-foreground">
+        <nav aria-label="Main">
+          <ul className="flex items-center gap-5 text-sm text-muted-foreground md:gap-8">
             {links.map((link) => (
-              <li key={link.href}>
+              <li key={link.href} className={link.href === '#about' ? 'hidden sm:block' : undefined}>
                 <a href={link.href} className="transition-colors hover:text-foreground">
                   {link.label}
                 </a>
@@ -33,47 +25,7 @@ export function SiteHeader() {
             ))}
           </ul>
         </nav>
-
-        <a
-          href={site.mapsUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="View MJ Interiors location in Google Maps"
-          className="ml-auto inline-flex size-10 items-center justify-center rounded-full bg-primary text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary md:ml-8 md:h-10 md:w-auto md:gap-2 md:px-4"
-        >
-          <MapPin className="size-4" aria-hidden="true" />
-          <span className="hidden text-sm font-medium md:inline">Location</span>
-        </a>
-
-        <button
-          type="button"
-          onClick={() => setOpen((v) => !v)}
-          aria-expanded={open}
-          aria-controls="mobile-menu"
-          className="-mr-2 inline-flex size-10 items-center justify-center rounded-md text-foreground transition-colors hover:bg-muted md:hidden"
-        >
-          <span className="sr-only">{open ? 'Close menu' : 'Open menu'}</span>
-          {open ? <X className="size-5" aria-hidden="true" /> : <Menu className="size-5" aria-hidden="true" />}
-        </button>
       </div>
-
-      {open && (
-        <nav id="mobile-menu" aria-label="Mobile" className="border-t border-border/60 bg-background md:hidden">
-          <ul className="mx-auto flex max-w-6xl flex-col px-5 py-2">
-            {links.map((link) => (
-              <li key={link.href}>
-                <a
-                  href={link.href}
-                  onClick={close}
-                  className="block border-b border-border/40 py-3 text-sm text-foreground last:border-b-0 transition-colors hover:text-muted-foreground"
-                >
-                  {link.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-      )}
     </header>
   )
 }
