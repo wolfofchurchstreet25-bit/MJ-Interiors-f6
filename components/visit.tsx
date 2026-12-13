@@ -5,7 +5,7 @@ import { SectionHeading } from './section-heading'
 export function Visit() {
   return (
     <section id="visit" aria-labelledby="visit-heading" className="scroll-mt-16 border-t border-border">
-      <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24">
+      <div className="mx-auto max-w-6xl px-5 py-10 md:px-8 md:py-24">
         <SectionHeading id="visit-heading" eyebrow="Visit" title="Hours & location" />
         <div className="grid gap-12 md:grid-cols-2">
           <div>

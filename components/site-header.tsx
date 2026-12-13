@@ -18,7 +18,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/85 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:px-8">
-        <a href="#top" onClick={close} className="font-serif text-xl tracking-tight">
+        <a href="#top" onClick={close} className="font-serif text-lg tracking-tight md:text-xl">
           {site.name}
         </a>
 
@@ -65,7 +65,7 @@ export function SiteHeader() {
                 <a
                   href={link.href}
                   onClick={close}
-                  className="block border-b border-border/40 py-3.5 text-base text-foreground last:border-b-0 transition-colors hover:text-muted-foreground"
+                  className="block border-b border-border/40 py-3 text-sm text-foreground last:border-b-0 transition-colors hover:text-muted-foreground"
                 >
                   {link.label}
                 </a>
