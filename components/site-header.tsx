@@ -34,28 +34,30 @@ export function SiteHeader() {
           </ul>
         </nav>
 
-        <a
-          href={site.mapsUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          onClick={close}
-          className="inline-flex size-10 items-center justify-center rounded-full bg-primary px-0 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:size-auto md:h-9 md:justify-between md:px-4"
-        >
-          <MapPin className="size-4" aria-hidden="true" />
-          <span className="sr-only md:not-sr-only">Location</span>
-          <span className="sr-only">(opens in a new tab)</span>
-        </a>
+        <div className="flex items-center gap-1">
+          <a
+            href={site.mapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={close}
+            className="inline-flex size-10 items-center justify-center rounded-full bg-primary px-0 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:size-auto md:h-9 md:justify-between md:px-4"
+          >
+            <MapPin className="size-4" aria-hidden="true" />
+            <span className="sr-only md:not-sr-only">Location</span>
+            <span className="sr-only">(opens in a new tab)</span>
+          </a>
 
-        <button
-          type="button"
-          onClick={() => setOpen((v) => !v)}
-          aria-expanded={open}
-          aria-controls="mobile-menu"
-          className="-mr-2 inline-flex size-10 items-center justify-center rounded-md text-foreground transition-colors hover:bg-muted md:hidden"
-        >
-          <span className="sr-only">{open ? 'Close menu' : 'Open menu'}</span>
-          {open ? <X className="size-5" aria-hidden="true" /> : <Menu className="size-5" aria-hidden="true" />}
-        </button>
+          <button
+            type="button"
+            onClick={() => setOpen((v) => !v)}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            className="inline-flex size-10 items-center justify-center rounded-md text-foreground transition-colors hover:bg-muted md:hidden"
+          >
+            <span className="sr-only">{open ? 'Close menu' : 'Open menu'}</span>
+            {open ? <X className="size-5" aria-hidden="true" /> : <Menu className="size-5" aria-hidden="true" />}
+          </button>
+        </div>
       </div>
 
       {open && (
