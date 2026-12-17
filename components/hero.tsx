@@ -5,9 +5,6 @@ import { WhatsAppButton } from './whatsapp-button'
 export function Hero() {
   return (
     <section id="top" className="mx-auto max-w-6xl px-5 pt-12 pb-16 md:px-8 md:pt-20 md:pb-24">
-      <p className="mb-6 inline-flex rounded-full border border-border px-3 py-1 text-xs text-muted-foreground">
-        Sample design, not yet published
-      </p>
       <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">
         Interior Design · Akshayanagar, Bengaluru
       </p>
@@ -18,7 +15,7 @@ export function Hero() {
         {site.tagline}
       </p>
       <div className="mt-8">
-        <WhatsAppButton size="sm" className="h-12 px-6 text-base" />
+        <WhatsAppButton size="sm" iconOnlyMobile className="md:h-12 md:px-6 md:text-base" />
       </div>
     </section>
   )

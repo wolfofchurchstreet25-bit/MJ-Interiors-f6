@@ -39,10 +39,10 @@ export function SiteHeader() {
           target="_blank"
           rel="noopener noreferrer"
           onClick={close}
-          className="inline-flex h-10 items-center gap-2 rounded-full bg-primary px-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:h-9 md:px-4"
+          className="inline-flex size-10 items-center justify-center rounded-full bg-primary px-0 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:size-auto md:h-9 md:justify-between md:px-4"
         >
           <MapPin className="size-4" aria-hidden="true" />
-          <span>Location</span>
+          <span className="sr-only md:not-sr-only">Location</span>
           <span className="sr-only">(opens in a new tab)</span>
         </a>
 
