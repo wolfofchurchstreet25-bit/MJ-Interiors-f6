@@ -36,7 +36,7 @@ const sections = [
     items: [
       {
         title: 'Website content',
-        body: 'The text and images on this website are for general information about our studio and services. Project photos are illustrative and may not represent finished client work.',
+        body: 'Project photos may not represent finished client work.',
       },
       {
         title: 'Quotes and services',
