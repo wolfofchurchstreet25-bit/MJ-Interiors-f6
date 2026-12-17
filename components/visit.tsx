@@ -22,11 +22,18 @@ export function Visit() {
           </div>
           <div>
             <h3 className="text-sm font-medium uppercase tracking-[0.15em] text-muted-foreground">Studio</h3>
-            <address className="mt-5 font-serif text-2xl not-italic leading-snug tracking-tight md:text-3xl">
-              {site.address}
-            </address>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <ExternalLink href={site.mapsUrl}>Open in Google Maps</ExternalLink>
+            <div className="relative mt-5 overflow-hidden rounded-2xl border border-border bg-muted">
+              <iframe
+                title="Map to MJ Interiors in Akshayanagar, Bengaluru"
+                src={`https://www.google.com/maps?q=${encodeURIComponent(site.address)}&output=embed`}
+                className="block aspect-[4/3] w-full md:aspect-[16/10]"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
+              <ExternalLink className="absolute bottom-4 left-4 bg-background/95 shadow-sm backdrop-blur-sm" href={site.mapsUrl}>
+                Open in Google Maps
+              </ExternalLink>
             </div>
           </div>
         </div>
@@ -35,13 +42,21 @@ export function Visit() {
   )
 }
 
-function ExternalLink({ href, children }: { href: string; children: React.ReactNode }) {
+function ExternalLink({
+  href,
+  children,
+  className = '',
+}: {
+  href: string
+  children: React.ReactNode
+  className?: string
+}) {
   return (
     <a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex h-11 items-center gap-2 rounded-full border border-foreground/20 px-5 text-sm font-medium transition-colors hover:border-foreground hover:bg-foreground hover:text-background"
+      className={`inline-flex h-11 items-center gap-2 rounded-full border border-foreground/20 px-5 text-sm font-medium transition-colors hover:border-foreground hover:bg-foreground hover:text-background ${className}`}
     >
       {children}
       <ArrowUpRight className="size-4" aria-hidden="true" />
