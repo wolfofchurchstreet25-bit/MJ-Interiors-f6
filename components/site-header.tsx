@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Menu, X } from 'lucide-react'
+import { MapPin, Menu, X } from 'lucide-react'
 import { site } from '@/lib/site'
 
 const links = [
@@ -33,6 +33,18 @@ export function SiteHeader() {
             ))}
           </ul>
         </nav>
+
+        <a
+          href={site.mapsUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={close}
+          className="inline-flex h-10 items-center gap-2 rounded-full bg-primary px-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:h-9 md:px-4"
+        >
+          <MapPin className="size-4" aria-hidden="true" />
+          <span>Location</span>
+          <span className="sr-only">(opens in a new tab)</span>
+        </a>
 
         <button
           type="button"
